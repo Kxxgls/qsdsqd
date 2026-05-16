@@ -1,0 +1,1130 @@
+{\rtf1\fbidis\ansi\deff0\nouicompat{\fonttbl{\f0\fnil\fcharset0 Arial;}{\f1\fnil\fcharset178 Arial;}{\f2\fnil Arial;}{\f3\fnil\fcharset1 Segoe UI Symbol;}{\f4\fnil\fcharset1 Segoe UI Symbol;}{\f5\fnil\fcharset1 Segoe UI Emoji;}}
+{\*\generator Riched20 10.0.19041}\viewkind4\uc1 
+\pard\ltrpar\sa200\sl276\slmult1\fs22\lang1036 <!DOCTYPE html>\par
+<html lang="ar" dir="rtl">\par
+<head>\par
+    <meta charset="UTF-8">\par
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">\par
+    <title>\f1\rtlch\lang5121\'da\'ed\'cf \'e3\'ed\'e1\'c7\'cf \'d3\'da\'ed\'cf \'e4\'cf\'e6\'d4\f2\ltrch  \f3\u-10180?\u-8318?\f0\lang1033 </title>\par
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">\par
+    <style>\par
+        * \{\par
+            margin: 0;\par
+            padding: 0;\par
+            box-sizing: border-box;\par
+        \}\par
+\par
+        body \{\par
+            font-family: 'Tajawal', sans-serif;\par
+            background: #0a0a1a;\par
+            color: #fff;\par
+            overflow-x: hidden;\par
+            min-height: 100vh;\par
+        \}\par
+\par
+        /* === Stars Background === */\par
+        .stars-container \{\par
+            position: fixed;\par
+            top: 0; left: 0;\par
+            width: 100%; height: 100%;\par
+            pointer-events: none;\par
+            z-index: 0;\par
+        \}\par
+\par
+        .star \{\par
+            position: absolute;\par
+            width: 3px; height: 3px;\par
+            background: #fff;\par
+            border-radius: 50%;\par
+            animation: twinkle var(--duration) ease-in-out infinite;\par
+        \}\par
+\par
+        @keyframes twinkle \{\par
+            0%, 100% \{ opacity: 0.2; transform: scale(1); \}\par
+            50% \{ opacity: 1; transform: scale(1.5); \}\par
+        \}\par
+\par
+        /* === Confetti === */\par
+        .confetti-container \{\par
+            position: fixed;\par
+            top: 0; left: 0;\par
+            width: 100%; height: 100%;\par
+            pointer-events: none;\par
+            z-index: 100;\par
+            overflow: hidden;\par
+        \}\par
+\par
+        .confetti \{\par
+            position: absolute;\par
+            top: -20px;\par
+            width: 10px;\par
+            height: 10px;\par
+            opacity: 0;\par
+            animation: confettiFall var(--fall-duration) linear forwards;\par
+            animation-delay: var(--delay);\par
+        \}\par
+\par
+        @keyframes confettiFall \{\par
+            0% \{ transform: translateY(0) rotate(0deg) scale(0); opacity: 1; \}\par
+            10% \{ opacity: 1; transform: translateY(10vh) rotate(180deg) scale(1); \}\par
+            90% \{ opacity: 1; \}\par
+            100% \{ transform: translateY(110vh) rotate(720deg) scale(0.5); opacity: 0; \}\par
+        \}\par
+\par
+        /* === Floating Hearts === */\par
+        .hearts-container \{\par
+            position: fixed;\par
+            bottom: 0; left: 0;\par
+            width: 100%; height: 100%;\par
+            pointer-events: none;\par
+            z-index: 1;\par
+        \}\par
+\par
+        .floating-heart \{\par
+            position: absolute;\par
+            bottom: -50px;\par
+            font-size: var(--size);\par
+            animation: floatUp var(--float-duration) ease-in forwards;\par
+            animation-delay: var(--delay);\par
+            opacity: 0;\par
+        \}\par
+\par
+        @keyframes floatUp \{\par
+            0% \{ transform: translateY(0) translateX(0) rotate(0deg) scale(0); opacity: 0; \}\par
+            10% \{ opacity: 0.8; transform: translateY(-10vh) translateX(20px) rotate(15deg) scale(1); \}\par
+            50% \{ opacity: 0.6; transform: translateY(-50vh) translateX(-20px) rotate(-15deg) scale(0.9); \}\par
+            90% \{ opacity: 0.2; \}\par
+            100% \{ transform: translateY(-110vh) translateX(30px) rotate(25deg) scale(0.3); opacity: 0; \}\par
+        \}\par
+\par
+        /* === Main Content === */\par
+        .main-wrapper \{\par
+            position: relative;\par
+            z-index: 10;\par
+        \}\par
+\par
+        /* === Hero Section === */\par
+        .hero \{\par
+            min-height: 100vh;\par
+            display: flex;\par
+            flex-direction: column;\par
+            align-items: center;\par
+            justify-content: center;\par
+            text-align: center;\par
+            padding: 20px;\par
+            position: relative;\par
+        \}\par
+\par
+        .hero::before \{\par
+            content: '';\par
+            position: absolute;\par
+            top: 50%; left: 50%;\par
+            transform: translate(-50%, -50%);\par
+            width: 600px; height: 600px;\par
+            background: radial-gradient(circle, rgba(255, 107, 157, 0.15) 0%, transparent 70%);\par
+            border-radius: 50%;\par
+            pointer-events: none;\par
+        \}\par
+\par
+        .birthday-badge \{\par
+            display: inline-flex;\par
+            align-items: center;\par
+            gap: 8px;\par
+            padding: 8px 24px;\par
+            background: linear-gradient(135deg, rgba(255,107,157,0.2), rgba(255,215,0,0.2));\par
+            border: 1px solid rgba(255,107,157,0.3);\par
+            border-radius: 50px;\par
+            font-size: 0.9rem;\par
+            color: #ff6b9d;\par
+            margin-bottom: 30px;\par
+            animation: badgePulse 2s ease-in-out infinite;\par
+        \}\par
+\par
+        @keyframes badgePulse \{\par
+            0%, 100% \{ box-shadow: 0 0 20px rgba(255,107,157,0.2); \}\par
+            50% \{ box-shadow: 0 0 40px rgba(255,107,157,0.4); \}\par
+        \}\par
+\par
+        .hero-title \{\par
+            font-size: clamp(2.5rem, 8vw, 5rem);\par
+            font-weight: 900;\par
+            line-height: 1.2;\par
+            margin-bottom: 10px;\par
+            animation: titleReveal 1.5s ease-out forwards;\par
+            opacity: 0;\par
+            transform: translateY(30px);\par
+        \}\par
+\par
+        @keyframes titleReveal \{\par
+            to \{ opacity: 1; transform: translateY(0); \}\par
+        \}\par
+\par
+        .hero-title .name \{\par
+            background: linear-gradient(135deg, #ff6b9d, #ffd700, #ff6b9d, #ff8a65);\par
+            background-size: 300% 300%;\par
+            -webkit-background-clip: text;\par
+            -webkit-text-fill-color: transparent;\par
+            background-clip: text;\par
+            animation: gradientShift 4s ease-in-out infinite;\par
+        \}\par
+\par
+        @keyframes gradientShift \{\par
+            0%, 100% \{ background-position: 0% 50%; \}\par
+            50% \{ background-position: 100% 50%; \}\par
+        \}\par
+\par
+        .hero-subtitle \{\par
+            font-size: clamp(1.2rem, 3vw, 1.8rem);\par
+            font-weight: 300;\par
+            color: rgba(255,255,255,0.7);\par
+            margin-bottom: 40px;\par
+            animation: subtitleReveal 1.5s ease-out 0.5s forwards;\par
+            opacity: 0;\par
+            transform: translateY(20px);\par
+        \}\par
+\par
+        @keyframes subtitleReveal \{\par
+            to \{ opacity: 1; transform: translateY(0); \}\par
+        \}\par
+\par
+        /* === Cake Animation === */\par
+        .cake-container \{\par
+            margin: 30px 0;\par
+            animation: cakeBounce 2s ease-in-out infinite;\par
+            cursor: pointer;\par
+            transition: transform 0.3s;\par
+        \}\par
+\par
+        .cake-container:hover \{\par
+            transform: scale(1.1);\par
+        \}\par
+\par
+        @keyframes cakeBounce \{\par
+            0%, 100% \{ transform: translateY(0); \}\par
+            50% \{ transform: translateY(-10px); \}\par
+        \}\par
+\par
+        .cake-svg \{\par
+            width: 150px;\par
+            height: 150px;\par
+        \}\par
+\par
+        /* === Candle Flame === */\par
+        .flame \{\par
+            animation: flicker 0.3s ease-in-out infinite alternate;\par
+            transform-origin: bottom center;\par
+        \}\par
+\par
+        @keyframes flicker \{\par
+            0% \{ transform: scale(1) rotate(-2deg); opacity: 1; \}\par
+            100% \{ transform: scale(1.1) rotate(2deg); opacity: 0.8; \}\par
+        \}\par
+\par
+        /* === Wish Button === */\par
+        .wish-btn \{\par
+            padding: 16px 48px;\par
+            font-size: 1.2rem;\par
+            font-family: 'Tajawal', sans-serif;\par
+            font-weight: 700;\par
+            color: #0a0a1a;\par
+            background: linear-gradient(135deg, #ff6b9d, #ffd700);\par
+            border: none;\par
+            border-radius: 50px;\par
+            cursor: pointer;\par
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);\par
+            box-shadow: 0 10px 40px rgba(255,107,157,0.3);\par
+            animation: btnAppear 1s ease-out 1s forwards;\par
+            opacity: 0;\par
+            transform: translateY(20px);\par
+            position: relative;\par
+            overflow: hidden;\par
+        \}\par
+\par
+        @keyframes btnAppear \{\par
+            to \{ opacity: 1; transform: translateY(0); \}\par
+        \}\par
+\par
+        .wish-btn::before \{\par
+            content: '';\par
+            position: absolute;\par
+            top: 0; left: -100%;\par
+            width: 100%; height: 100%;\par
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);\par
+            transition: left 0.5s;\par
+        \}\par
+\par
+        .wish-btn:hover::before \{\par
+            left: 100%;\par
+        \}\par
+\par
+        .wish-btn:hover \{\par
+            transform: translateY(-3px) scale(1.05);\par
+            box-shadow: 0 15px 50px rgba(255,107,157,0.5);\par
+        \}\par
+\par
+        .wish-btn:active \{\par
+            transform: translateY(0) scale(0.98);\par
+        \}\par
+\par
+        /* === Messages Section === */\par
+        .messages-section \{\par
+            padding: 80px 20px;\par
+            max-width: 900px;\par
+            margin: 0 auto;\par
+        \}\par
+\par
+        .section-title \{\par
+            text-align: center;\par
+            font-size: clamp(1.8rem, 4vw, 2.5rem);\par
+            font-weight: 800;\par
+            margin-bottom: 60px;\par
+            background: linear-gradient(135deg, #ff6b9d, #ffd700);\par
+            -webkit-background-clip: text;\par
+            -webkit-text-fill-color: transparent;\par
+            background-clip: text;\par
+        \}\par
+\par
+        .message-card \{\par
+            background: linear-gradient(135deg, rgba(255,107,157,0.08), rgba(255,215,0,0.05));\par
+            border: 1px solid rgba(255,107,157,0.15);\par
+            border-radius: 24px;\par
+            padding: 40px;\par
+            margin-bottom: 30px;\par
+            position: relative;\par
+            overflow: hidden;\par
+            opacity: 0;\par
+            transform: translateY(40px);\par
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);\par
+        \}\par
+\par
+        .message-card.visible \{\par
+            opacity: 1;\par
+            transform: translateY(0);\par
+        \}\par
+\par
+        .message-card:hover \{\par
+            border-color: rgba(255,107,157,0.4);\par
+            box-shadow: 0 20px 60px rgba(255,107,157,0.1);\par
+            transform: translateY(-5px);\par
+        \}\par
+\par
+        .message-card::before \{\par
+            content: '';\par
+            position: absolute;\par
+            top: 0; right: 0;\par
+            width: 150px; height: 150px;\par
+            background: radial-gradient(circle, rgba(255,107,157,0.1), transparent 70%);\par
+            border-radius: 50%;\par
+            pointer-events: none;\par
+        \}\par
+\par
+        .message-icon \{\par
+            font-size: 3rem;\par
+            margin-bottom: 15px;\par
+            display: block;\par
+        \}\par
+\par
+        .message-text \{\par
+            font-size: 1.3rem;\par
+            line-height: 2;\par
+            color: rgba(255,255,255,0.85);\par
+            font-weight: 400;\par
+        \}\par
+\par
+        .message-from \{\par
+            margin-top: 20px;\par
+            font-size: 1rem;\par
+            color: #ff6b9d;\par
+            font-weight: 700;\par
+        \}\par
+\par
+        /* === Timeline === */\par
+        .timeline-section \{\par
+            padding: 80px 20px;\par
+            max-width: 700px;\par
+            margin: 0 auto;\par
+        \}\par
+\par
+        .timeline-item \{\par
+            display: flex;\par
+            gap: 20px;\par
+            margin-bottom: 40px;\par
+            opacity: 0;\par
+            transform: translateX(30px);\par
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);\par
+        \}\par
+\par
+        .timeline-item.visible \{\par
+            opacity: 1;\par
+            transform: translateX(0);\par
+        \}\par
+\par
+        .timeline-dot \{\par
+            flex-shrink: 0;\par
+            width: 50px; height: 50px;\par
+            background: linear-gradient(135deg, #ff6b9d, #ffd700);\par
+            border-radius: 50%;\par
+            display: flex;\par
+            align-items: center;\par
+            justify-content: center;\par
+            font-size: 1.5rem;\par
+            box-shadow: 0 0 30px rgba(255,107,157,0.3);\par
+        \}\par
+\par
+        .timeline-content \{\par
+            background: rgba(255,255,255,0.03);\par
+            border: 1px solid rgba(255,255,255,0.06);\par
+            border-radius: 16px;\par
+            padding: 20px 25px;\par
+            flex: 1;\par
+        \}\par
+\par
+        .timeline-content h3 \{\par
+            font-size: 1.1rem;\par
+            font-weight: 700;\par
+            margin-bottom: 8px;\par
+            color: #ffd700;\par
+        \}\par
+\par
+        .timeline-content p \{\par
+            font-size: 1rem;\par
+            color: rgba(255,255,255,0.6);\par
+            line-height: 1.8;\par
+        \}\par
+\par
+        /* === Promise Section === */\par
+        .promise-section \{\par
+            padding: 80px 20px;\par
+            text-align: center;\par
+            position: relative;\par
+        \}\par
+\par
+        .promise-section::before \{\par
+            content: '';\par
+            position: absolute;\par
+            top: 0; left: 50%;\par
+            transform: translateX(-50%);\par
+            width: 80%; height: 1px;\par
+            background: linear-gradient(90deg, transparent, rgba(255,107,157,0.3), transparent);\par
+        \}\par
+\par
+        .promise-heart \{\par
+            font-size: 5rem;\par
+            animation: heartbeat 1.5s ease-in-out infinite;\par
+            display: inline-block;\par
+            margin-bottom: 30px;\par
+        \}\par
+\par
+        @keyframes heartbeat \{\par
+            0%, 100% \{ transform: scale(1); \}\par
+            15% \{ transform: scale(1.15); \}\par
+            30% \{ transform: scale(1); \}\par
+            45% \{ transform: scale(1.1); \}\par
+            60% \{ transform: scale(1); \}\par
+        \}\par
+\par
+        .promise-text \{\par
+            font-size: clamp(1.3rem, 3vw, 2rem);\par
+            font-weight: 700;\par
+            line-height: 1.8;\par
+            max-width: 700px;\par
+            margin: 0 auto 20px;\par
+            background: linear-gradient(135deg, #ff6b9d, #fff, #ffd700);\par
+            -webkit-background-clip: text;\par
+            -webkit-text-fill-color: transparent;\par
+            background-clip: text;\par
+        \}\par
+\par
+        .promise-sub \{\par
+            font-size: 1.1rem;\par
+            color: rgba(255,255,255,0.5);\par
+            font-weight: 300;\par
+        \}\par
+\par
+        /* === Letter Section === */\par
+        .letter-section \{\par
+            padding: 80px 20px;\par
+            max-width: 700px;\par
+            margin: 0 auto;\par
+        \}\par
+\par
+        .letter-card \{\par
+            background: linear-gradient(145deg, rgba(255,107,157,0.06), rgba(255,215,0,0.03));\par
+            border: 1px solid rgba(255,107,157,0.12);\par
+            border-radius: 24px;\par
+            padding: 50px 40px;\par
+            position: relative;\par
+            overflow: hidden;\par
+            opacity: 0;\par
+            transform: translateY(40px);\par
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);\par
+        \}\par
+\par
+        .letter-card.visible \{\par
+            opacity: 1;\par
+            transform: translateY(0);\par
+        \}\par
+\par
+        .letter-card::after \{\par
+            content: '\f3\u-10179?\u-9076?\f0 ';\par
+            position: absolute;\par
+            top: 20px;\par
+            left: 20px;\par
+            font-size: 2rem;\par
+            opacity: 0.3;\par
+        \}\par
+\par
+        .letter-greeting \{\par
+            font-size: 1.5rem;\par
+            font-weight: 700;\par
+            color: #ff6b9d;\par
+            margin-bottom: 25px;\par
+        \}\par
+\par
+        .letter-body \{\par
+            font-size: 1.15rem;\par
+            line-height: 2.2;\par
+            color: rgba(255,255,255,0.75);\par
+        \}\par
+\par
+        .letter-signature \{\par
+            margin-top: 30px;\par
+            text-align: left;\par
+            font-size: 1.3rem;\par
+            font-weight: 700;\par
+            color: #ffd700;\par
+        \}\par
+\par
+        /* === Sparkle Cursor === */\par
+        .sparkle \{\par
+            position: fixed;\par
+            pointer-events: none;\par
+            z-index: 9999;\par
+            font-size: 12px;\par
+            animation: sparkleAnim 0.8s ease-out forwards;\par
+        \}\par
+\par
+        @keyframes sparkleAnim \{\par
+            0% \{ transform: scale(1) translateY(0); opacity: 1; \}\par
+            100% \{ transform: scale(0) translateY(-30px); opacity: 0; \}\par
+        \}\par
+\par
+        /* === Music Toggle === */\par
+        .music-toggle \{\par
+            position: fixed;\par
+            bottom: 30px;\par
+            left: 30px;\par
+            width: 50px; height: 50px;\par
+            border-radius: 50%;\par
+            background: rgba(255,107,157,0.15);\par
+            border: 1px solid rgba(255,107,157,0.3);\par
+            color: #ff6b9d;\par
+            font-size: 1.3rem;\par
+            cursor: pointer;\par
+            z-index: 1000;\par
+            display: flex;\par
+            align-items: center;\par
+            justify-content: center;\par
+            transition: all 0.3s;\par
+            backdrop-filter: blur(10px);\par
+        \}\par
+\par
+        .music-toggle:hover \{\par
+            background: rgba(255,107,157,0.25);\par
+            transform: scale(1.1);\par
+        \}\par
+\par
+        .music-toggle.playing \{\par
+            animation: musicPulse 1s ease-in-out infinite;\par
+        \}\par
+\par
+        @keyframes musicPulse \{\par
+            0%, 100% \{ box-shadow: 0 0 20px rgba(255,107,157,0.2); \}\par
+            50% \{ box-shadow: 0 0 40px rgba(255,107,157,0.4); \}\par
+        \}\par
+\par
+        /* === Scroll indicator === */\par
+        .scroll-indicator \{\par
+            position: absolute;\par
+            bottom: 30px;\par
+            left: 50%;\par
+            transform: translateX(-50%);\par
+            display: flex;\par
+            flex-direction: column;\par
+            align-items: center;\par
+            gap: 8px;\par
+            animation: scrollBounce 2s ease-in-out infinite;\par
+            opacity: 0.5;\par
+        \}\par
+\par
+        @keyframes scrollBounce \{\par
+            0%, 100% \{ transform: translateX(-50%) translateY(0); \}\par
+            50% \{ transform: translateX(-50%) translateY(10px); \}\par
+        \}\par
+\par
+        .scroll-indicator span \{\par
+            font-size: 0.75rem;\par
+            color: rgba(255,255,255,0.4);\par
+            text-transform: uppercase;\par
+            letter-spacing: 3px;\par
+        \}\par
+\par
+        .scroll-arrow \{\par
+            width: 20px; height: 20px;\par
+            border-right: 2px solid rgba(255,255,255,0.3);\par
+            border-bottom: 2px solid rgba(255,255,255,0.3);\par
+            transform: rotate(45deg);\par
+        \}\par
+\par
+        /* === Footer === */\par
+        .footer \{\par
+            text-align: center;\par
+            padding: 40px 20px;\par
+            color: rgba(255,255,255,0.2);\par
+            font-size: 0.85rem;\par
+        \}\par
+\par
+        .footer .heart-icon \{\par
+            color: #ff6b9d;\par
+            animation: heartbeat 1.5s ease-in-out infinite;\par
+            display: inline-block;\par
+        \}\par
+\par
+        /* === Blow candles modal === */\par
+        .blow-modal \{\par
+            position: fixed;\par
+            top: 0; left: 0;\par
+            width: 100%; height: 100%;\par
+            background: rgba(0,0,0,0.85);\par
+            z-index: 2000;\par
+            display: none;\par
+            align-items: center;\par
+            justify-content: center;\par
+            flex-direction: column;\par
+            gap: 30px;\par
+            backdrop-filter: blur(10px);\par
+        \}\par
+\par
+        .blow-modal.active \{\par
+            display: flex;\par
+            animation: fadeIn 0.5s ease-out;\par
+        \}\par
+\par
+        @keyframes fadeIn \{\par
+            from \{ opacity: 0; \}\par
+            to \{ opacity: 1; \}\par
+        \}\par
+\par
+        .blow-cake \{\par
+            font-size: 8rem;\par
+            animation: cakeBounce 2s ease-in-out infinite;\par
+        \}\par
+\par
+        .blow-text \{\par
+            font-size: 1.5rem;\par
+            font-weight: 700;\par
+            text-align: center;\par
+            color: #ffd700;\par
+        \}\par
+\par
+        .blow-instruction \{\par
+            font-size: 1rem;\par
+            color: rgba(255,255,255,0.5);\par
+            animation: pulse 1.5s ease-in-out infinite;\par
+        \}\par
+\par
+        @keyframes pulse \{\par
+            0%, 100% \{ opacity: 0.5; \}\par
+            50% \{ opacity: 1; \}\par
+        \}\par
+\par
+        .blow-btn \{\par
+            padding: 14px 40px;\par
+            font-size: 1.1rem;\par
+            font-family: 'Tajawal', sans-serif;\par
+            font-weight: 700;\par
+            color: #0a0a1a;\par
+            background: linear-gradient(135deg, #ffd700, #ff6b9d);\par
+            border: none;\par
+            border-radius: 50px;\par
+            cursor: pointer;\par
+            transition: all 0.3s;\par
+        \}\par
+\par
+        .blow-btn:hover \{\par
+            transform: scale(1.05);\par
+            box-shadow: 0 10px 40px rgba(255,215,0,0.3);\par
+        \}\par
+\par
+        .wish-reveal \{\par
+            display: none;\par
+            text-align: center;\par
+            animation: wishReveal 1s ease-out;\par
+        \}\par
+\par
+        .wish-reveal.active \{\par
+            display: block;\par
+        \}\par
+\par
+        @keyframes wishReveal \{\par
+            from \{ opacity: 0; transform: scale(0.5); \}\par
+            to \{ opacity: 1; transform: scale(1); \}\par
+        \}\par
+\par
+        .wish-reveal-text \{\par
+            font-size: clamp(1.5rem, 4vw, 2.5rem);\par
+            font-weight: 900;\par
+            background: linear-gradient(135deg, #ff6b9d, #ffd700, #fff);\par
+            -webkit-background-clip: text;\par
+            -webkit-text-fill-color: transparent;\par
+            background-clip: text;\par
+            margin-bottom: 15px;\par
+        \}\par
+\par
+        .wish-reveal-sub \{\par
+            font-size: 1.2rem;\par
+            color: rgba(255,255,255,0.6);\par
+        \}\par
+\par
+        /* === Responsive === */\par
+        @media (max-width: 768px) \{\par
+            .message-card \{ padding: 25px; \}\par
+            .letter-card \{ padding: 30px 25px; \}\par
+            .timeline-item \{ gap: 12px; \}\par
+            .timeline-dot \{ width: 40px; height: 40px; font-size: 1.2rem; \}\par
+        \}\par
+\par
+        /* === Glow orbs === */\par
+        .orb \{\par
+            position: fixed;\par
+            border-radius: 50%;\par
+            filter: blur(80px);\par
+            opacity: 0.15;\par
+            pointer-events: none;\par
+            z-index: 0;\par
+        \}\par
+\par
+        .orb-1 \{\par
+            width: 400px; height: 400px;\par
+            background: #ff6b9d;\par
+            top: -100px; right: -100px;\par
+            animation: orbFloat1 8s ease-in-out infinite;\par
+        \}\par
+\par
+        .orb-2 \{\par
+            width: 350px; height: 350px;\par
+            background: #ffd700;\par
+            bottom: -100px; left: -100px;\par
+            animation: orbFloat2 10s ease-in-out infinite;\par
+        \}\par
+\par
+        .orb-3 \{\par
+            width: 300px; height: 300px;\par
+            background: #8b5cf6;\par
+            top: 50%; left: 50%;\par
+            animation: orbFloat3 12s ease-in-out infinite;\par
+        \}\par
+\par
+        @keyframes orbFloat1 \{\par
+            0%, 100% \{ transform: translate(0, 0); \}\par
+            50% \{ transform: translate(-50px, 50px); \}\par
+        \}\par
+\par
+        @keyframes orbFloat2 \{\par
+            0%, 100% \{ transform: translate(0, 0); \}\par
+            50% \{ transform: translate(50px, -50px); \}\par
+        \}\par
+\par
+        @keyframes orbFloat3 \{\par
+            0%, 100% \{ transform: translate(-50%, -50%); \}\par
+            50% \{ transform: translate(calc(-50% + 30px), calc(-50% - 30px)); \}\par
+        \}\par
+    </style>\par
+</head>\par
+<body>\par
+\par
+    <!-- Glow Orbs -->\par
+    <div class="orb orb-1"></div>\par
+    <div class="orb orb-2"></div>\par
+    <div class="orb orb-3"></div>\par
+\par
+    <!-- Stars -->\par
+    <div class="stars-container" id="stars"></div>\par
+\par
+    <!-- Confetti -->\par
+    <div class="confetti-container" id="confetti"></div>\par
+\par
+    <!-- Floating Hearts -->\par
+    <div class="hearts-container" id="hearts"></div>\par
+\par
+    <!-- Blow Candles Modal -->\par
+    <div class="blow-modal" id="blowModal">\par
+        <div class="blow-cake">\f3\u-10180?\u-8318?\f0 </div>\par
+        <div class="blow-text">\f1\rtlch\lang5121\'c3\'d8\'dd\'c6\'ed \'c7\'e1\'d4\'e3\'e6\'da \'e6\'c3\'e3\'e4\'ed \'c3\'e3\'e4\'ed\'c9\f0\ltrch\lang1036 !</div>\par
+        <div class="blow-instruction">\f4\lang5121\u10024?\f2\lang1033  \f1\rtlch\lang5121\'c7\'d6\'db\'d8\'ed \'c7\'e1\'d2\'d1 \'e6\'c3\'db\'e3\'d6\'ed \'da\'ed\'e4\'ed\'df\f2\ltrch  \f4\u10024?\f0\lang1033 </div>\par
+        <button class="blow-btn" id="blowBtn">\f5\u-10179?\u-8849?\u-497?\f2  \f1\rtlch\lang5121\'c3\'d8\'dd\'c6\'ed \'c7\'e1\'d4\'e3\'e6\'da\f2\ltrch  \f5\u-10179?\u-8849?\u-497?\f0\lang1033 </button>\par
+        <div class="wish-reveal" id="wishReveal">\par
+            <div class="wish-reveal-text">\f3\u-10180?\u-8311?\f2  \f1\rtlch\lang5121\'df\'e1 \'c3\'e3\'e4\'ed\'c7\'ca\'df \'ca\'ca\'cd\'de\'de \'ed\'c7 \'e4\'cf\'e6\'d4\f0\ltrch\lang1036 ! \f3\lang5121\u-10180?\u-8311?\f0\lang1033 </div>\par
+            <div class="wish-reveal-sub">\f1\rtlch\lang5121\'c8\'ed\'df\'e6 \'e5\'ed\'ca\'e3\'e4\'c7\'e1\'df \'df\'e1 \'ce\'ed\'d1 \'cf\'c7\'ed\'e3\'f0\'c7\f2\ltrch  \f3\u-10179?\u-9061?\f0\lang1033 </div>\par
+        </div>\par
+    </div>\par
+\par
+    <!-- Main Content -->\par
+    <div class="main-wrapper">\par
+\par
+        <!-- Hero -->\par
+        <section class="hero">\par
+            <div class="birthday-badge">\par
+                <span>\f3\u-10180?\u-8311?\f0 </span>\par
+                <span>\f1\rtlch\lang5121\'da\'ed\'cf \'e3\'ed\'e1\'c7\'cf \'d3\'da\'ed\'cf\f0\ltrch\lang1036 </span>\par
+                <span>\f3\lang5121\u-10180?\u-8311?\f0\lang1033 </span>\par
+            </div>\par
+\par
+            <h1 class="hero-title">\par
+                \f1\rtlch\lang5121\'da\'ed\'cf \'e3\'ed\'e1\'c7\'cf \'d3\'da\'ed\'cf\f0\ltrch\lang1036 <br>\par
+                <span class="name">\f1\rtlch\lang5121\'e4\'cf\'e6\'d4\f0\ltrch\lang1036 </span> \f3\lang5121\u-10180?\u-8392?\f0\lang1033\par
+            </h1>\par
+\par
+            <p class="hero-subtitle">\f1\rtlch\lang5121\'c7\'e1\'ed\'e6\'e3 \'ed\'e6\'e3\'df \'ed\'c7 \'c3\'db\'e1\'ec \'c7\'e1\'e4\'c7\'d3\f2\ltrch  \f3\u-10179?\u-9067?\f0\lang1033 </p>\par
+\par
+            <!-- Cake SVG -->\par
+            <div class="cake-container" id="cakeContainer">\par
+                <svg class="cake-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">\par
+                    <!-- Candle -->\par
+                    <rect x="95" y="30" width="10" height="40" rx="3" fill="#ffd700"/>\par
+                    <!-- Flame -->\par
+                    <ellipse class="flame" cx="100" cy="25" rx="8" ry="14" fill="#ff6b35">\par
+                        <animate attributeName="ry" values="14;16;14" dur="0.3s" repeatCount="indefinite"/>\par
+                    </ellipse>\par
+                    <ellipse class="flame" cx="100" cy="25" rx="4" ry="8" fill="#ffd700">\par
+                        <animate attributeName="ry" values="8;10;8" dur="0.3s" repeatCount="indefinite"/>\par
+                    </ellipse>\par
+                    <!-- Cake layers -->\par
+                    <rect x="40" y="70" width="120" height="35" rx="8" fill="#ff6b9d"/>\par
+                    <rect x="30" y="105" width="140" height="40" rx="8" fill="#ff8fab"/>\par
+                    <rect x="20" y="145" width="160" height="40" rx="8" fill="#ffb3c6"/>\par
+                    <!-- Frosting -->\par
+                    <circle cx="50" cy="70" r="8" fill="#fff" opacity="0.8"/>\par
+                    <circle cx="70" cy="68" r="10" fill="#fff" opacity="0.8"/>\par
+                    <circle cx="90" cy="66" r="9" fill="#fff" opacity="0.8"/>\par
+                    <circle cx="110" cy="68" r="10" fill="#fff" opacity="0.8"/>\par
+                    <circle cx="130" cy="70" r="8" fill="#fff" opacity="0.8"/>\par
+                    <circle cx="150" cy="68" r="9" fill="#fff" opacity="0.8"/>\par
+                    <!-- Decorations -->\par
+                    <circle cx="55" cy="88" r="3" fill="#ffd700"/>\par
+                    <circle cx="75" cy="85" r="3" fill="#ffd700"/>\par
+                    <circle cx="95" cy="88" r="3" fill="#ffd700"/>\par
+                    <circle cx="115" cy="85" r="3" fill="#ffd700"/>\par
+                    <circle cx="135" cy="88" r="3" fill="#ffd700"/>\par
+                    <circle cx="45" cy="122" r="4" fill="#ffd700"/>\par
+                    <circle cx="70" cy="120" r="4" fill="#ff6b9d"/>\par
+                    <circle cx="95" cy="122" r="4" fill="#ffd700"/>\par
+                    <circle cx="120" cy="120" r="4" fill="#ff6b9d"/>\par
+                    <circle cx="145" cy="122" r="4" fill="#ffd700"/>\par
+                    <!-- Stars -->\par
+                    <text x="35" y="165" font-size="12" fill="#ffd700">\f4\u9733?\f0 </text>\par
+                    <text x="65" y="168" font-size="10" fill="#ffd700">\f4\u9733?\f0 </text>\par
+                    <text x="95" y="165" font-size="12" fill="#ffd700">\f4\u9733?\f0 </text>\par
+                    <text x="125" y="168" font-size="10" fill="#ffd700">\f4\u9733?\f0 </text>\par
+                    <text x="155" y="165" font-size="12" fill="#ffd700">\f4\u9733?\f0 </text>\par
+                </svg>\par
+            </div>\par
+\par
+            <button class="wish-btn" id="wishBtn">\f4\u10024?\f2  \f1\rtlch\lang5121\'c3\'e3\'e4\'ed \'c3\'e3\'e4\'ed\'c9\f2\ltrch  \f4\u10024?\f0\lang1033 </button>\par
+\par
+            <div class="scroll-indicator">\par
+                <span>\f1\rtlch\lang5121\'c7\'d3\'df\'d1\'e6\'e1\'ed \'e1\'ca\'cd\'ca\f0\ltrch\lang1036 </span>\par
+                <div class="scroll-arrow"></div>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- Messages -->\par
+        <section class="messages-section">\par
+            <h\f1\rtlch\lang5121 2\f0\ltrch\lang1036  class="section-title">\f1\rtlch\lang5121\'d1\'d3\'c7\'c6\'e1 \'e1\'e4\'cf\'e6\'d4\f2\ltrch  \f3\u-10179?\u-9067?\f0\lang1033 </h2>\par
+\par
+            <div class="message-card" data-animate>\par
+                <span class="message-icon">\f3\u-10180?\u-8318?\f0 </span>\par
+                <p class="message-text">\par
+                    \f1\rtlch\lang5121\'da\'ed\'cf \'e3\'ed\'e1\'c7\'cf \'d3\'da\'ed\'cf \'ed\'c7 \'c3\'db\'e1\'ec \'e4\'cf\'e6\'d4 \'dd\'ed \'c7\'e1\'cf\'e4\'ed\'c7! \'df\'e1 \'d3\'e4\'c9 \'e6\'c5\'e4\'ca\'ed \'c8\'ce\'ed\'d1 \'e6\'d3\'da\'c7\'cf\'c9 \'e6\'cd\'c8. \'d1\'c8\'ed \'ed\'ce\'e1\'ed\'df\'ed \'e6\'ed\'cd\'dd\'d9\'df\'ed \'e6\'ed\'da\'d8\'ed\'df\'ed \'df\'e1 \'c7\'e1\'e1\'ed \'ca\'ca\'e3\'e4\'ed\'e5\f2\ltrch  \f5\u10084?\u-497?\f0\lang1033\par
+                </p>\par
+                <p class="message-from">\f2\emdash  \f1\rtlch\lang5121\'c8\'ed\'df\'e6\f2\ltrch  \f3\u-10180?\u-8417?\f0\lang1033 </p>\par
+            </div>\par
+\par
+            <div class="message-card" data-animate>\par
+                <span class="message-icon">\f3\u-10180?\u-8417?\f0 </span>\par
+                <p class="message-text">\par
+                    \f1\rtlch\lang5121\'c5\'e4\'ca\'ed \'e4\'e6\'d1 \'da\'ed\'e6\'e4\'ed \'e6\'d3\'c8\'c8 \'dd\'d1\'cd\'ca\'ed\'a1 \'ed\'e6\'e3 \'e3\'ed\'e1\'c7\'cf\'df \'e5\'e6 \'c3\'d3\'da\'cf \'ed\'e6\'e3 \'dd\'ed \'cd\'ed\'c7\'ca\'ed \'e1\'c3\'e4 \'c7\'e1\'cf\'e4\'ed\'c7 \'cc\'c7\'c8\'ca \'c3\'cc\'e3\'e1 \'c5\'e4\'d3\'c7\'e4\'ed\'c9 \'dd\'ed\'e5\f2\ltrch  \f3\u-10179?\u-9045?\f0\lang1033\par
+                </p>\par
+                <p class="message-from">\f2\emdash  \f1\rtlch\lang5121\'c8\'ed\'df\'e6\f2\ltrch  \f3\u-10179?\u-9061?\f0\lang1033 </p>\par
+            </div>\par
+\par
+            <div class="message-card" data-animate>\par
+                <span class="message-icon">\f3\u-10178?\u-8937?\f0 </span>\par
+                <p class="message-text">\par
+                    \f1\rtlch\lang5121\'e3\'e5\'e3\'c7 \'d5\'c7\'d1 \'e6\'e3\'e5\'e3\'c7 \'df\'c7\'e4\'a1 \'c3\'e4\'c7 \'e3\'da\'c7\'df\'ed \'dd\'ed \'df\'e1 \'e6\'de\'ca \'e6\'df\'e1 \'e1\'cd\'d9\'c9. \'dd\'ed \'dd\'d1\'cd\'df \'de\'c8\'e1 \'cd\'d2\'e4\'df\'a1 \'dd\'ed \'d3\'e5\'d1\'df \'de\'c8\'e1 \'e4\'e6\'e3\'df. \'c5\'e4\'ca\'ed \'e3\'d4 \'e1\'e6\'cd\'cf\'df \'c3\'c8\'cf\'f0\'c7\f2\ltrch  \f3\u-10179?\u-9046?\f0\lang1033\par
+                </p>\par
+                <p class="message-from">\f2\emdash  \f1\rtlch\lang5121\'c8\'ed\'df\'e6 \'c7\'e1\'e1\'ed \'cf\'c7\'ed\'e3\'f0\'c7 \'e3\'e6\'cc\'e6\'cf\f2\ltrch  \f5\u-10178?\u-8946?\f0\lang1033 </p>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- Timeline -->\par
+        <section class="timeline-section">\par
+            <h2 class="section-title">\f1\rtlch\lang5121\'e6\'da\'e6\'cf \'e3\'e4 \'c8\'ed\'df\'e6\f2\ltrch  \f3\u-10178?\u-8931?\f0\lang1033 </h2>\par
+\par
+            <div class="timeline-item" data-animate>\par
+                <div class="timeline-dot">\f5\u9728?\u-497?\f0 </div>\par
+                <div class="timeline-content">\par
+                    <h3>\f1\rtlch\lang5121\'dd\'ed \'df\'e1 \'d5\'c8\'c7\'cd\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 3\f0\ltrch\lang1036 >\par
+                    <p>\f1\rtlch\lang5121\'e5\'c8\'de\'ec \'c3\'e6\'e1 \'e6\'c7\'cd\'cf \'ed\'cf\'da\'ed\'e1\'df \'e6\'ed\'ca\'e3\'e4\'c7\'e1\'df \'ed\'e6\'e3 \'cd\'e1\'e6\f0\ltrch\lang1036 </p>\par
+                </div>\par
+            </div>\par
+\par
+            <div class="timeline-item" data-animate>\par
+                <div class="timeline-dot">\f5\lang5121\u-10180?\u-8409?\u-497?\f0\lang1033 </div>\par
+                <div class="timeline-content">\par
+                    <h3>\f1\rtlch\lang5121\'e1\'e3\'c7 \'c7\'e1\'cf\'e4\'ed\'c7 \'ca\'d6\'ed\'de\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 3\f0\ltrch\lang1036 >\par
+                    <p>\f1\rtlch\lang5121\'e5\'c8\'de\'ec \'cc\'e4\'c8\'df \'c3\'d3\'e3\'da\'df\'ed \'e6\'c3\'e6\'de\'dd \'e3\'da\'c7\'df\'ed \'e1\'cd\'cf \'e3\'c7 \'ca\'dd\'d1\'cc\'ed\f0\ltrch\lang1036 </p>\par
+                </div>\par
+            </div>\par
+\par
+            <div class="timeline-item" data-animate>\par
+                <div class="timeline-dot">\f3\lang5121\u-10180?\u-8273?\f0\lang1033 </div>\par
+                <div class="timeline-content">\par
+                    <h3>\f1\rtlch\lang5121\'dd\'ed \'c3\'cd\'e1\'c7\'e3\'df \'e6\'c3\'e5\'cf\'c7\'dd\'df\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 3\f0\ltrch\lang1036 >\par
+                    <p>\f1\rtlch\lang5121\'e5\'cf\'da\'e3\'df \'e6\'c3\'d4\'cc\'da\'df \'e6\'c3\'d3\'c7\'da\'cf\'df \'ca\'cd\'de\'de\'ed \'df\'e1 \'c7\'e1\'e1\'ed \'c8\'ca\'ca\'e3\'e4\'ed\'e5\f0\ltrch\lang1036 </p>\par
+                </div>\par
+            </div>\par
+\par
+            <div class="timeline-item" data-animate>\par
+                <div class="timeline-dot">\f3\lang5121\u-10179?\u-8702?\f0\lang1033 </div>\par
+                <div class="timeline-content">\par
+                    <h3>\f1\rtlch\lang5121\'dd\'ed \'df\'e1 \'c3\'e6\'de\'c7\'ca \'dd\'d1\'cd\'df\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 3\f0\ltrch\lang1036 >\par
+                    <p>\f1\rtlch\lang5121\'e5\'c8\'de\'ec \'c3\'e6\'e1 \'e6\'c7\'cd\'cf \'ed\'dd\'d1\'cd \'e3\'da\'c7\'df\'ed \'e6\'ed\'cd\'ca\'dd\'e1 \'c8\'c5\'e4\'cc\'c7\'d2\'c7\'ca\'df\f0\ltrch\lang1036 </p>\par
+                </div>\par
+            </div>\par
+\par
+            <div class="timeline-item" data-animate>\par
+                <div class="timeline-dot">\f3\lang5121\u-10180?\u-8423?\f0\lang1033 </div>\par
+                <div class="timeline-content">\par
+                    <h3>\f1\rtlch\lang5121\'e6\'dd\'ed \'df\'e1 \'e1\'ed\'e1\'c9\f0\ltrch\lang1036 </h\f1\rtlch\lang5121 3\f0\ltrch\lang1036 >\par
+                    <p>\f1\rtlch\lang5121\'c3\'ca\'e3\'e4\'c7\'e1\'df \'c3\'cd\'e1\'c7\'e3 \'d3\'da\'ed\'cf\'c9 \'e6\'c3\'c8\'de\'ec \'c2\'ce\'d1 \'e6\'c7\'cd\'cf \'ed\'dd\'df\'d1\'df \'c5\'e4\'df \'e3\'d4 \'e1\'e6\'cd\'cf\'df\f0\ltrch\lang1036 </p>\par
+                </div>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- Promise -->\par
+        <section class="promise-section">\par
+            <div class="promise-heart">\f5\lang5121\u10084?\u-497?\f0\lang1033 </div>\par
+            <p class="promise-text">\par
+                \f1\rtlch\lang5121\'c3\'e4\'c7 \'c8\'ed\'df\'e6 \'e3\'da\'c7\'df\'ed \'dd\'ed \'df\'e1 \'e6\'de\'ca\f0\ltrch\lang1036 <br>\par
+                \f1\rtlch\lang5121\'dd\'ed \'df\'e1 \'dd\'d1\'cd\'c9 \'e6\'df\'e1 \'d6\'ed\'de\'c9\f0\ltrch\lang1036 <br>\par
+                \f1\rtlch\lang5121\'e3\'c7 \'ca\'de\'e1\'de\'ed\'d4.. \'c5\'e4\'ca\'ed \'e3\'d4 \'e1\'e6\'cd\'cf\'df \'c3\'c8\'cf\'f0\'c7\f2\ltrch  \f3\u-10179?\u-9067?\f0\lang1033\par
+            </p>\par
+            <p class="promise-sub">\f1\rtlch\lang5121\'e5\'d0\'c7 \'e6\'da\'cf \'e3\'e4 \'c8\'ed\'df\'e6 \'e1\'e4\'cf\'e6\'d4\f2\ltrch  \f3\u-10178?\u-8931?\f0\lang1033 </p>\par
+        </section>\par
+\par
+        <!-- Letter -->\par
+        <section class="letter-section">\par
+            <div class="letter-card" data-animate>\par
+                <p class="letter-greeting">\f1\rtlch\lang5121\'da\'d2\'ed\'d2\'ca\'ed \'e4\'cf\'e6\'d4\f2\ltrch  \f3\u-10180?\u-8392?\f0\lang1033 </p>\par
+                <p class="letter-body">\par
+                    \f1\rtlch\lang5121\'df\'e1 \'d3\'e4\'c9 \'e6\'c5\'e4\'ca\'ed \'d8\'ed\'c8\'c9 \'e6\'d3\'da\'ed\'cf\'c9 \'e6\'dd\'d1\'cd\'c7\'e4\'c9. \'d1\'c8\'ed \'ed\'cf\'ed\'e3 \'da\'e1\'ed\'df\'ed \'e4\'da\'e3\'c9 \'c7\'e1\'d5\'cd\'c9 \'e6\'c7\'e1\'d3\'da\'c7\'cf\'c9 \'e6\'ed\'cd\'de\'de \'e1\'df \'df\'e1 \'c7\'e1\'e1\'ed \'dd\'ed \'ce\'c7\'d8\'d1\'df\f0\ltrch\lang1036 .<br><br>\par
+                    \f1\rtlch\lang5121\'c3\'c8\'db\'c7\'df\'ed \'ca\'da\'d1\'dd\'ed \'c5\'e4\'df \'c5\'e4\'d3\'c7\'e4\'e5 \'e3\'e3\'ed\'d2\'c9 \'e6\'db\'c7\'e1\'ed\'c9\'a1 \'e6\'c5\'e4 \'e6\'cc\'e6\'cf\'df \'dd\'ed \'cd\'ed\'c7\'ca\'ed \'e5\'cf\'ed\'c9 \'df\'c8\'ed\'d1\'c9. \'d4\'df\'d1\'f0\'c7 \'c5\'e4\'df \'c5\'e4\'ca\'ed \'e3\'e6\'cc\'e6\f5\ltrch\u1583?\u-497?\u1577?.<br><br>\par
+                    \u1605?\u1607?\u1605?\u1575? \u1603?\u1575?\u1606? \u1575?\u1604?\u1608?\u1602?\u1578? \u1571?\u1608? \u1575?\u1604?\u1592?\u1585?\u1601?\u1548? \u1578?\u1584?\u1603?\u1585?\u1610? \u1573?\u1606? \u1601?\u1610? \u1588?\u1582?\u1589? \u1575?\u1587?\u1605?\u1607? \u1576?\u1610?\u1603?\u1608? \u1583?\u1575?\u1610?\u1605?\u1611?\u1575? \u1581?\u1575?\u1590?\u1585? \u1608?\u1605?\u1587?\u1578?\u1593?\u1583? \u1610?\u1602?\u1601? \u1580?\u1606?\u1576?\u1603?.<br><br>\par
+                    \u1593?\u1610?\u1583? \u1605?\u1610?\u1604?\u1575?\u1583? \u1587?\u1593?\u1610?\u1583? \u1610?\u1575? \u1571?\u1580?\u1605?\u1604? \u1606?\u1583?\u1608?\u1588? \u1601?\u1610? \u1575?\u1604?\u1603?\u1608?\u1606? \f3\u-10180?\u-8318?\u-10180?\u-8311?\f0\lang1033\par
+                </p>\par
+                <p class="letter-signature">\f1\rtlch\lang5121\'e3\'da \'df\'e1 \'c7\'e1\'cd\'c8 \f2\ltrch\emdash  \f1\rtlch\'c8\'ed\'df\'e6\f2\ltrch  \f3\u-10179?\u-9061?\f0\lang1033 </p>\par
+            </div>\par
+        </section>\par
+\par
+        <!-- Footer -->\par
+        <div class="footer">\par
+            <p>\f1\rtlch\lang5121\'d5\'f5\'e4\'da \'c8\'df\'e1 \'cd\'c8 \'e3\'e4 \'c8\'ed\'df\'e6 \'e1\'e4\'cf\'e6\'d4\f0\ltrch\lang1036  <span class="heart-icon">\f5\lang5121\u10084?\u-497?\f0\lang1033 </span></p>\par
+            <p style="margin-top: 8px; font-size: 0.75rem;">\f1\rtlch\lang5121\'da\'ed\'cf \'e3\'ed\'e1\'c7\'cf \'d3\'da\'ed\'cf 2025\f2\ltrch  \f3\u-10180?\u-8318?\f0\lang1033 </p>\par
+        </div>\par
+    </div>\par
+\par
+    <!-- Music Toggle -->\par
+    <button class="music-toggle" id="musicToggle" title="\f1\rtlch\lang5121\'ca\'d4\'db\'ed\'e1 \'c7\'e1\'e3\'e6\'d3\'ed\'de\'ec\f0\ltrch\lang1036 ">\f3\lang5121\u-10180?\u-8267?\f0\lang1033 </button>\par
+\par
+    <!-- Audio -->\par
+    <audio id="bgMusic" loop>\par
+        <source src="https://cdn.pixabay.com/audio/2022/01/18/audio_d0a13f69d2.mp3" type="audio/mpeg">\par
+    </audio>\par
+\par
+    <script>\par
+        // === Create Stars ===\par
+        function createStars() \{\par
+            const container = document.getElementById('stars');\par
+            for (let i = 0; i < 150; i++) \{\par
+                const star = document.createElement('div');\par
+                star.className = 'star';\par
+                star.style.left = Math.random() * 100 + '%';\par
+                star.style.top = Math.random() * 100 + '%';\par
+                star.style.setProperty('--duration', (2 + Math.random() * 4) + 's');\par
+                star.style.animationDelay = Math.random() * 3 + 's';\par
+                star.style.width = (1 + Math.random() * 3) + 'px';\par
+                star.style.height = star.style.width;\par
+                container.appendChild(star);\par
+            \}\par
+        \}\par
+\par
+        // === Create Confetti ===\par
+        function launchConfetti() \{\par
+            const container = document.getElementById('confetti');\par
+            container.innerHTML = '';\par
+            const colors = ['#ff6b9d', '#ffd700', '#ff8a65', '#8b5cf6', '#06d6a0', '#fff', '#ff4757', '#70a1ff'];\par
+            const shapes = ['square', 'circle'];\par
+\par
+            for (let i = 0; i < 100; i++) \{\par
+                const confetti = document.createElement('div');\par
+                confetti.className = 'confetti';\par
+                const color = colors[Math.floor(Math.random() * colors.length)];\par
+                const shape = shapes[Math.floor(Math.random() * shapes.length)];\par
+                confetti.style.left = Math.random() * 100 + '%';\par
+                confetti.style.background = color;\par
+                confetti.style.borderRadius = shape === 'circle' ? '50%' : '2px';\par
+                confetti.style.width = (5 + Math.random() * 10) + 'px';\par
+                confetti.style.height = (5 + Math.random() * 10) + 'px';\par
+                confetti.style.setProperty('--fall-duration', (3 + Math.random() * 4) + 's');\par
+                confetti.style.setProperty('--delay', Math.random() * 2 + 's');\par
+                container.appendChild(confetti);\par
+            \}\par
+\par
+            setTimeout(() => \{ container.innerHTML = ''; \}, 8000);\par
+        \}\par
+\par
+        // === Create Floating Hearts ===\par
+        function createHearts() \{\par
+            const container = document.getElementById('hearts');\par
+            const hearts = ['\f5\u10084?\u-497?\f0 ', '\f3\u-10179?\u-9067?\f0 ', '\f3\u-10179?\u-9066?\f0 ', '\f3\u-10179?\u-9065?\f0 ', '\f3\u-10179?\u-9069?\f0 ', '\f3\u-10180?\u-8392?\f0 ', '\f4\u10024?\f0 ', '\f3\u-10179?\u-9061?\f0 '];\par
+\par
+            for (let i = 0; i < 15; i++) \{\par
+                const heart = document.createElement('div');\par
+                heart.className = 'floating-heart';\par
+                heart.textContent = hearts[Math.floor(Math.random() * hearts.length)];\par
+                heart.style.left = Math.random() * 100 + '%';\par
+                heart.style.setProperty('--size', (1 + Math.random() * 1.5) + 'rem');\par
+                heart.style.setProperty('--float-duration', (8 + Math.random() * 8) + 's');\par
+                heart.style.setProperty('--delay', Math.random() * 10 + 's');\par
+                container.appendChild(heart);\par
+            \}\par
+        \}\par
+\par
+        // === Sparkle on Cursor ===\par
+        let sparkleThrottle = 0;\par
+        document.addEventListener('mousemove', (e) => \{\par
+            if (Date.now() - sparkleThrottle < 80) return;\par
+            sparkleThrottle = Date.now();\par
+\par
+            const sparkle = document.createElement('div');\par
+            sparkle.className = 'sparkle';\par
+            const emojis = ['\f4\u10024?\f0 ', '\f4\u11088?\f0 ', '\f3\u-10179?\u-9045?\f0 ', '\f3\u-10180?\u-8417?\f0 '];\par
+            sparkle.textContent = emojis[Math.floor(Math.random() * emojis.length)];\par
+            sparkle.style.left = e.clientX + 'px';\par
+            sparkle.style.top = e.clientY + 'px';\par
+            document.body.appendChild(sparkle);\par
+            setTimeout(() => sparkle.remove(), 800);\par
+        \});\par
+\par
+        // === Scroll Animations ===\par
+        const observer = new IntersectionObserver((entries) => \{\par
+            entries.forEach(entry => \{\par
+                if (entry.isIntersecting) \{\par
+                    entry.target.classList.add('visible');\par
+                \}\par
+            \});\par
+        \}, \{ threshold: 0.15 \});\par
+\par
+        document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));\par
+\par
+        // === Wish Button ===\par
+        document.getElementById('wishBtn').addEventListener('click', () => \{\par
+            document.getElementById('blowModal').classList.add('active');\par
+            launchConfetti();\par
+        \});\par
+\par
+        // === Blow Candles ===\par
+        document.getElementById('blowBtn').addEventListener('click', () => \{\par
+            const btn = document.getElementById('blowBtn');\par
+            const instruction = document.querySelector('.blow-instruction');\par
+            const cake = document.querySelector('.blow-cake');\par
+            const text = document.querySelector('.blow-text');\par
+            const wishReveal = document.getElementById('wishReveal');\par
+\par
+            // Animate candle blow\par
+            btn.style.display = 'none';\par
+            instruction.style.display = 'none';\par
+            cake.textContent = '\f3\u-10180?\u-8318?\f0 ';\par
+            text.textContent = '\f3\u-10180?\u-8311?\f2  \f1\rtlch\lang5121\'e5\'f5\'e6\'e6\'e6\'e6\'dd\f0\ltrch\lang1036 ! \f3\lang5121\u-10180?\u-8311?\f0\lang1033 ';\par
+            text.style.color = '#ffd700';\par
+\par
+            // Big confetti explosion\par
+            launchConfetti();\par
+            setTimeout(launchConfetti, 500);\par
+            setTimeout(launchConfetti, 1000);\par
+\par
+            // Show wish\par
+            setTimeout(() => \{\par
+                cake.style.display = 'none';\par
+                text.style.display = 'none';\par
+                wishReveal.classList.add('active');\par
+            \}, 1500);\par
+\par
+            // Close modal after\par
+            setTimeout(() => \{\par
+                document.getElementById('blowModal').classList.remove('active');\par
+                document.getElementById('blowBtn').style.display = '';\par
+                document.querySelector('.blow-instruction').style.display = '';\par
+                document.querySelector('.blow-cake').style.display = '';\par
+                document.querySelector('.blow-text').style.display = '';\par
+                document.getElementById('wishReveal').classList.remove('active');\par
+                document.querySelector('.blow-text').textContent = '\f1\rtlch\lang5121\'c3\'d8\'dd\'c6\'ed \'c7\'e1\'d4\'e3\'e6\'da \'e6\'c3\'e3\'e4\'ed \'c3\'e3\'e4\'ed\'c9\f0\ltrch\lang1036 !';\par
+                document.querySelector('.blow-text').style.color = '#ffd\f1\rtlch\lang5121 700\f0\ltrch\lang1036 ';\par
+            \}, \f1\rtlch\lang5121 5000\f0\ltrch\lang1036 );\par
+        \});\par
+\par
+        // === Close modal on background click ===\par
+        document.getElementById('blowModal').addEventListener('click', (e) => \{\par
+            if (e.target === document.getElementById('blowModal')) \{\par
+                document.getElementById('blowModal').classList.remove('active');\par
+            \}\par
+        \});\par
+\par
+        // === Music Toggle ===\par
+        const musicBtn = document.getElementById('musicToggle');\par
+        const bgMusic = document.getElementById('bgMusic');\par
+        let isPlaying = false;\par
+\par
+        musicBtn.addEventListener('click', () => \{\par
+            if (isPlaying) \{\par
+                bgMusic.pause();\par
+                musicBtn.textContent = '\f3\lang5121\u-10180?\u-8267?\f0\lang1033 ';\par
+                musicBtn.classList.remove('playing');\par
+            \} else \{\par
+                bgMusic.volume = 0.3;\par
+                bgMusic.play().catch(() => \{\});\par
+                musicBtn.textContent = '\f3\u-10179?\u-8950?\f0 ';\par
+                musicBtn.classList.add('playing');\par
+            \}\par
+            isPlaying = !isPlaying;\par
+        \});\par
+\par
+        // === Auto confetti on load ===\par
+        setTimeout(launchConfetti, 1000);\par
+\par
+        // === Init ===\par
+        createStars();\par
+        createHearts();\par
+\par
+        // === Recreate hearts periodically ===\par
+        setInterval(() => \{\par
+            const container = document.getElementById('hearts');\par
+            container.innerHTML = '';\par
+            createHearts();\par
+        \}, 20000);\par
+    </script>\par
+</body>\par
+</html>\lang1036\par
+}
+ 
